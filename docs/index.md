@@ -24,6 +24,8 @@ chapter07_radiation_mechanisms
 chapter08_photometric_concepts
 chapter09_spectroscopic_concepts
 chapter10_stellar_structure_and_evolution
+chapter11_compact_objects
+chapter12_the_sun
 ```
 
 
