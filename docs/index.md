@@ -26,6 +26,10 @@ chapter09_spectroscopic_concepts
 chapter10_stellar_structure_and_evolution
 chapter11_compact_objects
 chapter12_the_sun
+chapter13_exoplanets
+chapter14_stellar_clusters_and_associations
+chapter15_milky_way_and_galaxies
+chapter16_cosmology
 ```
 
 
